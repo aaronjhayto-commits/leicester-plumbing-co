@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Leicester Plumbing Co</title>
+  <meta name="description" content="Contact form for enquiries and quotes.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/logo.svg">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div class="left">
+      <a href="index.html" aria-label="Home">
+        <img class="logo" src="assets/logo.svg" alt="Leicester Plumbing Co logo">
+      </a>
+    </div>
+    <nav class="right">
+      <a class="link" href="index.html">Home</a>
+      <a class="link" href="services.html">Services</a>
+      <a class="link" href="about.html">About</a>
+      <a class="link" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>Send a message and we’ll reply promptly.</p>
+    <div class="grid-2" style="margin-top:16px">
+      <div class="card">
+        <h3>Message form</h3>
+        <form method="POST" action="https://formspree.io/f/your-id">
+          <div class="grid-2">
+            <div><label>Name<br><input name="name" required placeholder="Your name" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:10px"></label></div>
+            <div><label>Email<br><input type="email" name="email" required placeholder="you@email.com" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:10px"></label></div>
+          </div>
+          <div style="margin-top:12px"><label>Phone<br><input name="phone" placeholder="Optional" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:10px"></label></div>
+          <div style="margin-top:12px"><label>Message<br><textarea name="message" rows="5" required placeholder="Tell us what you need" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:10px"></textarea></label></div>
+          <div style="margin-top:14px"><button class="btn" type="submit">Send message</button></div>
+        </form>
+        <div class="notice" style="margin-top:14px">Use Formspree or Netlify forms to capture submissions for the demo.</div>
+      </div>
+      <div class="card">
+        <h3>Other ways</h3>
+        <p class="small">Replace with real details for a live business.</p>
+        <ul>
+          <li>Email: demo@example.com</li>
+          <li>WhatsApp: +44 7000 000000</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+      <div>© 2025 Leicester Plumbing Co</div>
+      <div style="display:flex;gap:14px">
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="chat-toggle" aria-label="Open chat">💬</button>
+<div id="chat-panel" role="dialog" aria-label="Website assistant">
+  <div class="chat-header">
+    <strong>Leicester Plumbing Assistant</strong>
+    <button id="chat-close" class="btn outline" style="padding:6px 10px;border-width:1px">Close</button>
+  </div>
+  <div class="chat-body" id="chat-body">
+    <div class="msg bot">Hi! I can answer quick questions about services, hours, pricing, and booking. Try: "Do you do boiler repairs?"</div>
+  </div>
+  <div class="chat-input">
+    <input id="chat-input" placeholder="Type a question… (e.g., emergency callout)"/>
+    <button id="chat-send" class="btn">Send</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

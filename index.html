@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leicester Plumbing Co — Local Plumbers in Leicester</title>
+  <meta name="description" content="Reliable plumbing services in Leicester. Installations, repairs, emergencies.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/logo.svg">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div class="left">
+      <a href="index.html" aria-label="Home">
+        <img class="logo" src="assets/logo.svg" alt="Leicester Plumbing Co logo">
+      </a>
+    </div>
+    <nav class="right">
+      <a class="link" href="index.html">Home</a>
+      <a class="link" href="services.html">Services</a>
+      <a class="link" href="about.html">About</a>
+      <a class="link" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="grid">
+      <div>
+        <span class="badge">Local & dependable</span>
+        <h1>Plumbing done right — <br>for homes in Leicester</h1>
+        <p class="lead">Repairs, installations, and emergency callouts. Transparent pricing and friendly service.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="contact.html">Get a quote</a>
+          <a class="btn outline" href="services.html">View services</a>
+        </div>
+        <p class="small" style="margin-top:10px;opacity:.8">Demo site — content is placeholder.</p>
+      </div>
+      <div>
+        <div class="card">
+          <h3 style="margin:0 0 8px">Quick Quote</h3>
+          <p class="small" style="margin-top:0">Tell us what you need and we’ll get back quickly.</p>
+          <form method="POST" action="https://formspree.io/f/your-id">
+            <div class="grid-2">
+              <div><label>Name<br><input name="name" required placeholder="Your name" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:10px"></label></div>
+              <div><label>Phone<br><input name="phone" placeholder="Optional" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:10px"></label></div>
+            </div>
+            <div style="margin-top:12px"><label>Email<br><input type="email" name="email" required placeholder="you@email.com" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:10px"></label></div>
+            <div style="margin-top:12px"><label>How can we help?<br><textarea name="message" required rows="4" placeholder="e.g., leaking tap in kitchen" style="width:100%;padding:10px;border:1px solid #e5e7eb;border-radius:10px"></textarea></label></div>
+            <div style="margin-top:14px;display:flex;gap:10px;align-items:center">
+              <button class="btn" type="submit">Send</button>
+              <span class="small">By submitting, you agree to be contacted regarding your request.</span>
+            </div>
+          </form>
+          <div class="notice" style="margin-top:14px">Replace the form action with your Formspree/Netlify endpoint.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Popular services</h2>
+    <p class="small">This is a demo list — customise for the real business.</p>
+    <div class="grid-3" style="margin-top:16px">
+      <div class="card">
+        <h3>Emergency Callouts</h3>
+        <p>Rapid response for leaks, bursts, and blockages.</p>
+      </div>
+      <div class="card">
+        <h3>Boiler Repair & Service</h3>
+        <p>Diagnostics and maintenance to keep your heating running.</p>
+      </div>
+      <div class="card">
+        <h3>Bathroom Installations</h3>
+        <p>From new taps to full refits, neatly finished.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="grid-2">
+      <div class="card">
+        <h3>Why choose us</h3>
+        <ul>
+          <li>Clear communication</li>
+          <li>Up-front estimates</li>
+          <li>Respect for your home</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Areas covered</h3>
+        <p>Leicester and nearby areas. Adjust to suit the real coverage.</p>
+        <div class="small">LE1, LE2, LE3, LE4, Oadby, Wigston, Braunstone, etc.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+      <div>© 2025 Leicester Plumbing Co</div>
+      <div style="display:flex;gap:14px">
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="chat-toggle" aria-label="Open chat">💬</button>
+<div id="chat-panel" role="dialog" aria-label="Website assistant">
+  <div class="chat-header">
+    <strong>Leicester Plumbing Assistant</strong>
+    <button id="chat-close" class="btn outline" style="padding:6px 10px;border-width:1px">Close</button>
+  </div>
+  <div class="chat-body" id="chat-body">
+    <div class="msg bot">Hi! I can answer quick questions about services, hours, pricing, and booking. Try: "Do you do boiler repairs?"</div>
+  </div>
+  <div class="chat-input">
+    <input id="chat-input" placeholder="Type a question… (e.g., emergency callout)"/>
+    <button id="chat-send" class="btn">Send</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
